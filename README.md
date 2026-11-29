@@ -194,7 +194,7 @@ pie showData title Where my commits went, last 12 months
     "LifeEngine AI" : 13
     "skill-navigator-hub" : 10
     "School" : 9
-    "others" : 29
+    "others" : 27
 ```
 <!-- AUTO:PIE:END -->
 
@@ -227,7 +227,7 @@ pie showData title Where my commits went, last 12 months
 | [Stock_Market](https://github.com/AyushPandey510/Stock_Market) | 1 | 1 | Apr 2026 | 01 Apr 2026 | `Python` | 33 KB |
 | [Madhav-gpt](https://github.com/AyushPandey510/Madhav-gpt) | 5 | 1 | Mar 2026 | 24 Mar 2026 | `JavaScript` | 50 KB |
 | [Algerian_Forest_](https://github.com/AyushPandey510/Algerian_Forest_) | 2 | 1 | Mar 2026 | 21 Mar 2026 | `Python` | 56.7 MB |
-| [PhisGuard](https://github.com/AyushPandey510/Phis_Shield) | 3 | 1 | Nov 2025 | 29 Nov 2025 | `Python` | 555 KB |
+| [PhisGuard](https://github.com/AyushPandey510/Phis_Shield) | 3 | 0 | Nov 2025 | 29 Nov 2025 | `Python` | 555 KB |
 | [RustCart API](https://github.com/AyushPandey510/Rust-Ecom-Api) | 5 | 0 | Jul 2025 | 13 Oct 2025 | `Rust` | 146 KB |
 | [Zettabyte](https://github.com/AyushPandey510/Zettabyte) | 3 | 0 | Jul 2025 | 10 Jul 2025 | `TypeScript` | 221 KB |
 <!-- AUTO:COMPARE:END -->
@@ -266,7 +266,7 @@ pie showData title Where my commits went, last 12 months
 | 16 | [**Stock_Market**](https://github.com/AyushPandey510/Stock_Market)<br><sub>No description yet.</sub> | `Python` | [Initial commit](https://github.com/AyushPandey510/Stock_Market/commit/0a7983a0e12d6cb19eece95fe298a04ccccecc45)<br><sub>8mo ago</sub> | dormant |
 | 17 | [**Madhav-gpt**](https://github.com/AyushPandey510/Madhav-gpt)<br><sub>No description yet.</sub> | `JavaScript` | [Fixed the issues listed in BUGFIXES.md](https://github.com/AyushPandey510/Madhav-gpt/commit/fd7404c888822d8720abf808022173317488c6ef)<br><sub>8mo ago</sub> | dormant |
 | 18 | [**Algerian_Forest_**](https://github.com/AyushPandey510/Algerian_Forest_)<br><sub>No description yet.</sub> | `Python` | [score changes](https://github.com/AyushPandey510/Algerian_Forest_/commit/dbf4fcf392f81fc8afd53592a12cf00534146919)<br><sub>8mo ago</sub> | dormant |
-| 19 | [**PhisGuard**](https://github.com/AyushPandey510/Phis_Shield)<br><sub>Chrome extension + Flask API that scores URLs &amp; emails with scikit-le…</sub> | `Python` | [Final Changes before submission](https://github.com/AyushPandey510/Phis_Shield/commit/87ad0f3b2ca1f08e21174ff721982cc6e82106a7)<br><sub>12mo ago</sub> | dormant |
+| 19 | [**PhisGuard**](https://github.com/AyushPandey510/Phis_Shield)<br><sub>Chrome extension + Flask API that scores URLs &amp; emails with scikit-le…</sub> | `Python` | [Final Changes before submission](https://github.com/AyushPandey510/Phis_Shield/commit/87ad0f3b2ca1f08e21174ff721982cc6e82106a7)<br><sub>1y ago</sub> | dormant |
 | 20 | [**RustCart API**](https://github.com/AyushPandey510/Rust-Ecom-Api)<br><sub>E-commerce backend: Actix Web, Postgres, JWT/RBAC, Razorpay, Swagger.</sub> | `Rust` | [swagger sand other errors resolved](https://github.com/AyushPandey510/Rust-Ecom-Api/commit/dd9b7d4b5f083f06035e2572c2dcff9b28a27d20)<br><sub>1y ago</sub> | dormant |
 | 21 | [**Zettabyte**](https://github.com/AyushPandey510/Zettabyte)<br><sub>Event manager with QR check-in. FastAPI + SQLAlchemy backend, React/V…</sub> | `TypeScript` | [frontend added](https://github.com/AyushPandey510/Zettabyte/commit/a74df207f319234978c4732449daa48e7ba02325)<br><sub>1y ago</sub> | dormant |
 
@@ -277,6 +277,6 @@ pie showData title Where my commits went, last 12 months
 
 <p align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Updated automatically · 28 Nov 2026, 20:18 UTC</sub>
+<sub>Updated automatically · 29 Nov 2026, 07:41 UTC</sub>
 <!-- AUTO:UPDATED:END -->
 </p>
