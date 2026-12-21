@@ -166,9 +166,9 @@ flowchart TB
 <!-- AUTO:COMMITS:START -->
 | When | Repo | Commit |
 |:--|:--|:--|
-| <sub>4h ago</sub> | **otto** | [`a213afe`](https://github.com/AyushPandey510/otto/commit/a213afeadd2eec3c4a184183ebd0c60ef78d2f18) fix: added app icon and sundry fixes |
-| <sub>5h ago</sub> | **otto** | [`231bc8d`](https://github.com/AyushPandey510/otto/commit/231bc8df176e32c4f5577dfa132aea31de950f79) fix: for now not deployin cloudfront |
-| <sub>5h ago</sub> | **otto** | [`cf9143d`](https://github.com/AyushPandey510/otto/commit/cf9143dc19d9c573b396b334899db7ce575dfaae) feat: added oauth |
+| <sub>12h ago</sub> | **otto** | [`a213afe`](https://github.com/AyushPandey510/otto/commit/a213afeadd2eec3c4a184183ebd0c60ef78d2f18) fix: added app icon and sundry fixes |
+| <sub>13h ago</sub> | **otto** | [`231bc8d`](https://github.com/AyushPandey510/otto/commit/231bc8df176e32c4f5577dfa132aea31de950f79) fix: for now not deployin cloudfront |
+| <sub>13h ago</sub> | **otto** | [`cf9143d`](https://github.com/AyushPandey510/otto/commit/cf9143dc19d9c573b396b334899db7ce575dfaae) feat: added oauth |
 | <sub>1mo ago</sub> | **build_my_own_series** | [`e7d0efb`](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15) made chat service in rust |
 | <sub>1mo ago</sub> | **Portfolio** | [`430d2b1`](https://github.com/AyushPandey510/Portfolio/commit/430d2b1e6a0276fd73314e9ab3909761fe8ece55) Add Counter Drop live link |
 | <sub>1mo ago</sub> | **Portfolio** | [`39d22fd`](https://github.com/AyushPandey510/Portfolio/commit/39d22fd5b23b6064e1f937ec34ebf460f362ffea) Add Google Search Console verification |
@@ -244,7 +244,7 @@ pie showData title Where my commits went, last 12 months
 <!-- AUTO:ALL:START -->
 | # | Project | Stack | Last commit | Status |
 |:-:|:--|:--|:--|:-:|
-| 01 | [**otto**](https://github.com/AyushPandey510/otto)<br><sub>No description yet.</sub> | `TypeScript` | [fix: added app icon and sundry fixes](https://github.com/AyushPandey510/otto/commit/a213afeadd2eec3c4a184183ebd0c60ef78d2f18)<br><sub>4h ago</sub> | active |
+| 01 | [**otto**](https://github.com/AyushPandey510/otto)<br><sub>No description yet.</sub> | `TypeScript` | [fix: added app icon and sundry fixes](https://github.com/AyushPandey510/otto/commit/a213afeadd2eec3c4a184183ebd0c60ef78d2f18)<br><sub>12h ago</sub> | active |
 | 02 | [**build_my_own_series**](https://github.com/AyushPandey510/build_my_own_series)<br><sub>No description yet.</sub> | `Makefile` | [made chat service in rust](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15)<br><sub>1mo ago</sub> | stable |
 | 03 | [**Portfolio**](https://github.com/AyushPandey510/Portfolio) · [live ↗](https://portfolio-ayushpandey.vercel.app)<br><sub>Personal site. React, Vite, TypeScript, shadcn/ui, Tailwind.</sub> | `TypeScript` | [Add Counter Drop live link](https://github.com/AyushPandey510/Portfolio/commit/430d2b1e6a0276fd73314e9ab3909761fe8ece55)<br><sub>1mo ago</sub> | stable |
 | 04 | [**changeshare**](https://github.com/AyushPandey510/changeshare)<br><sub>No description yet.</sub> | `TypeScript` | [Switch CLI release to Node.js package](https://github.com/AyushPandey510/changeshare/commit/c8b163bf5f8eea0bbc7d7278a45bbbb761c37c97)<br><sub>2mo ago</sub> | stable |
@@ -279,6 +279,6 @@ pie showData title Where my commits went, last 12 months
 
 <p align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Updated automatically · 20 Dec 2026, 21:45 UTC</sub>
+<sub>Updated automatically · 21 Dec 2026, 05:53 UTC</sub>
 <!-- AUTO:UPDATED:END -->
 </p>
