@@ -166,9 +166,9 @@ flowchart TB
 <!-- AUTO:COMMITS:START -->
 | When | Repo | Commit |
 |:--|:--|:--|
-| <sub>12m ago</sub> | **otto** | [`c88a886`](https://github.com/AyushPandey510/otto/commit/c88a886e21448f08f6364f166bd0bc4fc6ed8abf) feat: public collection |
-| <sub>35m ago</sub> | **otto** | [`6c38072`](https://github.com/AyushPandey510/otto/commit/6c380720aa4ae5e2ba68d8fea106af4c6f79852d) fix: keyboard issue |
-| <sub>22h ago</sub> | **otto** | [`a213afe`](https://github.com/AyushPandey510/otto/commit/a213afeadd2eec3c4a184183ebd0c60ef78d2f18) fix: added app icon and sundry fixes |
+| <sub>8h ago</sub> | **otto** | [`8c6fb24`](https://github.com/AyushPandey510/otto/commit/8c6fb24dfb93c600a90ac0b17664e7fa80019355) fix: updated ci |
+| <sub>8h ago</sub> | **otto** | [`6e5115e`](https://github.com/AyushPandey510/otto/commit/6e5115eefee90d5a3af166fb50c2568ab41a04d4) Public collections, UI refresh, manual deploy |
+| <sub>9h ago</sub> | **otto** | [`c88a886`](https://github.com/AyushPandey510/otto/commit/c88a886e21448f08f6364f166bd0bc4fc6ed8abf) feat: public collection |
 | <sub>1mo ago</sub> | **build_my_own_series** | [`e7d0efb`](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15) made chat service in rust |
 | <sub>1mo ago</sub> | **Portfolio** | [`430d2b1`](https://github.com/AyushPandey510/Portfolio/commit/430d2b1e6a0276fd73314e9ab3909761fe8ece55) Add Counter Drop live link |
 | <sub>1mo ago</sub> | **Portfolio** | [`39d22fd`](https://github.com/AyushPandey510/Portfolio/commit/39d22fd5b23b6064e1f937ec34ebf460f362ffea) Add Google Search Console verification |
@@ -192,8 +192,8 @@ pie showData title Where my commits went, last 12 months
     "Placement_study_Material" : 18
     "changeshare" : 16
     "LifeEngine AI" : 13
+    "otto" : 11
     "skill-navigator-hub" : 10
-    "otto" : 9
     "others" : 36
 ```
 <!-- AUTO:PIE:END -->
@@ -209,7 +209,7 @@ pie showData title Where my commits went, last 12 months
 <!-- AUTO:COMPARE:START -->
 | Project | Commits | Active days (12m) | First commit | Latest commit | Main language | Size |
 |:--|--:|--:|:--|:--|:--|--:|
-| [otto](https://github.com/AyushPandey510/otto) | 9 | 2 | Dec 2026 | 21 Dec 2026 | `TypeScript` | 657 KB |
+| [otto](https://github.com/AyushPandey510/otto) | 11 | 2 | Dec 2026 | 21 Dec 2026 | `TypeScript` | 762 KB |
 | [build_my_own_series](https://github.com/AyushPandey510/build_my_own_series) | 1 | 1 | Nov 2026 | 12 Nov 2026 | `Makefile` | 141 KB |
 | [Portfolio](https://github.com/AyushPandey510/Portfolio) | 8 | 4 | Jan 2026 | 02 Nov 2026 | `TypeScript` | 449 KB |
 | [changeshare](https://github.com/AyushPandey510/changeshare) | 25 | 1 | Oct 2026 | 18 Oct 2026 | `TypeScript` | 76 KB |
@@ -244,7 +244,7 @@ pie showData title Where my commits went, last 12 months
 <!-- AUTO:ALL:START -->
 | # | Project | Stack | Last commit | Status |
 |:-:|:--|:--|:--|:-:|
-| 01 | [**otto**](https://github.com/AyushPandey510/otto)<br><sub>No description yet.</sub> | `TypeScript` | [feat: public collection](https://github.com/AyushPandey510/otto/commit/c88a886e21448f08f6364f166bd0bc4fc6ed8abf)<br><sub>12m ago</sub> | active |
+| 01 | [**otto**](https://github.com/AyushPandey510/otto)<br><sub>No description yet.</sub> | `TypeScript` | [fix: updated ci](https://github.com/AyushPandey510/otto/commit/8c6fb24dfb93c600a90ac0b17664e7fa80019355)<br><sub>8h ago</sub> | active |
 | 02 | [**build_my_own_series**](https://github.com/AyushPandey510/build_my_own_series)<br><sub>No description yet.</sub> | `Makefile` | [made chat service in rust](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15)<br><sub>1mo ago</sub> | stable |
 | 03 | [**Portfolio**](https://github.com/AyushPandey510/Portfolio) · [live ↗](https://portfolio-ayushpandey.vercel.app)<br><sub>Personal site. React, Vite, TypeScript, shadcn/ui, Tailwind.</sub> | `TypeScript` | [Add Counter Drop live link](https://github.com/AyushPandey510/Portfolio/commit/430d2b1e6a0276fd73314e9ab3909761fe8ece55)<br><sub>1mo ago</sub> | stable |
 | 04 | [**changeshare**](https://github.com/AyushPandey510/changeshare)<br><sub>No description yet.</sub> | `TypeScript` | [Switch CLI release to Node.js package](https://github.com/AyushPandey510/changeshare/commit/c8b163bf5f8eea0bbc7d7278a45bbbb761c37c97)<br><sub>2mo ago</sub> | stable |
@@ -279,6 +279,6 @@ pie showData title Where my commits went, last 12 months
 
 <p align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Updated automatically · 21 Dec 2026, 15:47 UTC</sub>
+<sub>Updated automatically · 22 Dec 2026, 00:48 UTC</sub>
 <!-- AUTO:UPDATED:END -->
 </p>
