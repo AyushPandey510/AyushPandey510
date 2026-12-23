@@ -166,9 +166,9 @@ flowchart TB
 <!-- AUTO:COMMITS:START -->
 | When | Repo | Commit |
 |:--|:--|:--|
-| <sub>1d ago</sub> | **otto** | [`8c6fb24`](https://github.com/AyushPandey510/otto/commit/8c6fb24dfb93c600a90ac0b17664e7fa80019355) fix: updated ci |
-| <sub>1d ago</sub> | **otto** | [`6e5115e`](https://github.com/AyushPandey510/otto/commit/6e5115eefee90d5a3af166fb50c2568ab41a04d4) Public collections, UI refresh, manual deploy |
-| <sub>1d ago</sub> | **otto** | [`c88a886`](https://github.com/AyushPandey510/otto/commit/c88a886e21448f08f6364f166bd0bc4fc6ed8abf) feat: public collection |
+| <sub>2d ago</sub> | **otto** | [`8c6fb24`](https://github.com/AyushPandey510/otto/commit/8c6fb24dfb93c600a90ac0b17664e7fa80019355) fix: updated ci |
+| <sub>2d ago</sub> | **otto** | [`6e5115e`](https://github.com/AyushPandey510/otto/commit/6e5115eefee90d5a3af166fb50c2568ab41a04d4) Public collections, UI refresh, manual deploy |
+| <sub>2d ago</sub> | **otto** | [`c88a886`](https://github.com/AyushPandey510/otto/commit/c88a886e21448f08f6364f166bd0bc4fc6ed8abf) feat: public collection |
 | <sub>1mo ago</sub> | **build_my_own_series** | [`e7d0efb`](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15) made chat service in rust |
 | <sub>1mo ago</sub> | **Portfolio** | [`430d2b1`](https://github.com/AyushPandey510/Portfolio/commit/430d2b1e6a0276fd73314e9ab3909761fe8ece55) Add Counter Drop live link |
 | <sub>1mo ago</sub> | **Portfolio** | [`39d22fd`](https://github.com/AyushPandey510/Portfolio/commit/39d22fd5b23b6064e1f937ec34ebf460f362ffea) Add Google Search Console verification |
@@ -244,7 +244,7 @@ pie showData title Where my commits went, last 12 months
 <!-- AUTO:ALL:START -->
 | # | Project | Stack | Last commit | Status |
 |:-:|:--|:--|:--|:-:|
-| 01 | [**otto**](https://github.com/AyushPandey510/otto)<br><sub>No description yet.</sub> | `TypeScript` | [fix: updated ci](https://github.com/AyushPandey510/otto/commit/8c6fb24dfb93c600a90ac0b17664e7fa80019355)<br><sub>1d ago</sub> | active |
+| 01 | [**otto**](https://github.com/AyushPandey510/otto)<br><sub>No description yet.</sub> | `TypeScript` | [fix: updated ci](https://github.com/AyushPandey510/otto/commit/8c6fb24dfb93c600a90ac0b17664e7fa80019355)<br><sub>2d ago</sub> | active |
 | 02 | [**build_my_own_series**](https://github.com/AyushPandey510/build_my_own_series)<br><sub>No description yet.</sub> | `Makefile` | [made chat service in rust](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15)<br><sub>1mo ago</sub> | stable |
 | 03 | [**Portfolio**](https://github.com/AyushPandey510/Portfolio) · [live ↗](https://portfolio-ayushpandey.vercel.app)<br><sub>Personal site. React, Vite, TypeScript, shadcn/ui, Tailwind.</sub> | `TypeScript` | [Add Counter Drop live link](https://github.com/AyushPandey510/Portfolio/commit/430d2b1e6a0276fd73314e9ab3909761fe8ece55)<br><sub>1mo ago</sub> | stable |
 | 04 | [**changeshare**](https://github.com/AyushPandey510/changeshare)<br><sub>No description yet.</sub> | `TypeScript` | [Switch CLI release to Node.js package](https://github.com/AyushPandey510/changeshare/commit/c8b163bf5f8eea0bbc7d7278a45bbbb761c37c97)<br><sub>2mo ago</sub> | stable |
@@ -253,7 +253,7 @@ pie showData title Where my commits went, last 12 months
 | 07 | [**SwiftShare**](https://github.com/AyushPandey510/SwiftShare) · [live ↗](https://swift-share-tau.vercel.app)<br><sub>Send a file, share a 6-char code. Rust/warp API, React web, Flutter +…</sub> | `Dart` | [feat: added a structured design file in web a…](https://github.com/AyushPandey510/SwiftShare/commit/cdba414333e263f970623cd4cdeba2a58f9211c3)<br><sub>2mo ago</sub> | stable |
 | 08 | [**FieldTrace**](https://github.com/AyushPandey510/FieldTrace)<br><sub>No description yet.</sub> | `Dart` | [Quick Prototye Ready](https://github.com/AyushPandey510/FieldTrace/commit/ac9307ddcb5a7ebf881b348dcd3d3e91f26d7eb3)<br><sub>3mo ago</sub> | stable |
 | 09 | [**XpenseCalc**](https://github.com/AyushPandey510/expense_calc)<br><sub>Reads bank SMS, parses UPI/debit/credit and charts your spending. Flu…</sub> | `Dart` | [update: updated the readme](https://github.com/AyushPandey510/expense_calc/commit/71977b8c428a4dff69cc7899b784c2970bbadb55)<br><sub>4mo ago</sub> | dormant |
-| 10 | [**Procastinator**](https://github.com/AyushPandey510/Procastinator)<br><sub>No description yet.</sub> | `Makefile` | [fix:resolved bugs](https://github.com/AyushPandey510/Procastinator/commit/0421924b70d957f609741e70d8b2a3a3cd81157e)<br><sub>4mo ago</sub> | dormant |
+| 10 | [**Procastinator**](https://github.com/AyushPandey510/Procastinator)<br><sub>No description yet.</sub> | `Makefile` | [fix:resolved bugs](https://github.com/AyushPandey510/Procastinator/commit/0421924b70d957f609741e70d8b2a3a3cd81157e)<br><sub>5mo ago</sub> | dormant |
 | 11 | [**School-Management-System**](https://github.com/AyushPandey510/School-Management-System)<br><sub>No description yet.</sub> | `Dart` | [Initial Commit](https://github.com/AyushPandey510/School-Management-System/commit/92d82f99df1ae1ad35e0efe22c4d786efece91a3)<br><sub>7mo ago</sub> | dormant |
 | 12 | [**indiamart-data-engineering-pipeline**](https://github.com/AyushPandey510/indiamart-data-engineering-pipeline)<br><sub>No description yet.</sub> | `Python` | [Fix readme](https://github.com/AyushPandey510/indiamart-data-engineering-pipeline/commit/17d6c0d3d5eed62689e83c5bb74184e3f49142a1)<br><sub>7mo ago</sub> | dormant |
 
@@ -279,6 +279,6 @@ pie showData title Where my commits went, last 12 months
 
 <p align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Updated automatically · 23 Dec 2026, 14:01 UTC</sub>
+<sub>Updated automatically · 23 Dec 2026, 23:14 UTC</sub>
 <!-- AUTO:UPDATED:END -->
 </p>
