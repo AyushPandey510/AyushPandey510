@@ -166,13 +166,13 @@ flowchart TB
 <!-- AUTO:COMMITS:START -->
 | When | Repo | Commit |
 |:--|:--|:--|
-| <sub>21h ago</sub> | **otto** | [`b136bcf`](https://github.com/AyushPandey510/otto/commit/b136bcfafaac9cc23b7fe8b99fe69238ba2d1c82) Add Vercel Web Analytics |
-| <sub>22h ago</sub> | **otto** | [`6e6433e`](https://github.com/AyushPandey510/otto/commit/6e6433eed139694918ede004d80b3e42d1d9fa00) feat: chrome extension |
-| <sub>23h ago</sub> | **otto** | [`864522a`](https://github.com/AyushPandey510/otto/commit/864522a7eb7c8772bccd8276bcf0f9fdef6520fa) Vercel hosting and PWA |
+| <sub>6h ago</sub> | **Portfolio** | [`d85f331`](https://github.com/AyushPandey510/Portfolio/commit/d85f3312a65d15ec8db78ba4a7f5187438dd2bb3) Merge pull request #1 from AyushPandey510/vercel/install-vercel-web-a… |
+| <sub>1d ago</sub> | **otto** | [`b136bcf`](https://github.com/AyushPandey510/otto/commit/b136bcfafaac9cc23b7fe8b99fe69238ba2d1c82) Add Vercel Web Analytics |
+| <sub>1d ago</sub> | **otto** | [`6e6433e`](https://github.com/AyushPandey510/otto/commit/6e6433eed139694918ede004d80b3e42d1d9fa00) feat: chrome extension |
+| <sub>1d ago</sub> | **otto** | [`864522a`](https://github.com/AyushPandey510/otto/commit/864522a7eb7c8772bccd8276bcf0f9fdef6520fa) Vercel hosting and PWA |
 | <sub>1mo ago</sub> | **build_my_own_series** | [`e7d0efb`](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15) made chat service in rust |
 | <sub>1mo ago</sub> | **Portfolio** | [`430d2b1`](https://github.com/AyushPandey510/Portfolio/commit/430d2b1e6a0276fd73314e9ab3909761fe8ece55) Add Counter Drop live link |
 | <sub>1mo ago</sub> | **Portfolio** | [`39d22fd`](https://github.com/AyushPandey510/Portfolio/commit/39d22fd5b23b6064e1f937ec34ebf460f362ffea) Add Google Search Console verification |
-| <sub>1mo ago</sub> | **Portfolio** | [`813dffb`](https://github.com/AyushPandey510/Portfolio/commit/813dffb16e1d09365e1ed68201d6b451c88832b7) Web v2 |
 | <sub>2mo ago</sub> | **changeshare** | [`c8b163b`](https://github.com/AyushPandey510/changeshare/commit/c8b163bf5f8eea0bbc7d7278a45bbbb761c37c97) Switch CLI release to Node.js package |
 | <sub>2mo ago</sub> | **changeshare** | [`aea76cc`](https://github.com/AyushPandey510/changeshare/commit/aea76cc0788dcffb7b09b1207aa67b87691718f1) Fix retries for compressed CLI downloads |
 | <sub>2mo ago</sub> | **changeshare** | [`25175eb`](https://github.com/AyushPandey510/changeshare/commit/25175ebb5863de6ad6fb40cb6fe37ce7d7678ba8) Compress CLI release downloads |
@@ -194,7 +194,7 @@ pie showData title Where my commits went, last 12 months
     "otto" : 14
     "LifeEngine AI" : 13
     "skill-navigator-hub" : 10
-    "others" : 36
+    "others" : 37
 ```
 <!-- AUTO:PIE:END -->
 
@@ -209,9 +209,9 @@ pie showData title Where my commits went, last 12 months
 <!-- AUTO:COMPARE:START -->
 | Project | Commits | Active days (12m) | First commit | Latest commit | Main language | Size |
 |:--|--:|--:|:--|:--|:--|--:|
+| [Portfolio](https://github.com/AyushPandey510/Portfolio) | 10 | 5 | Jan 2026 | 26 Dec 2026 | `TypeScript` | 449 KB |
 | [otto](https://github.com/AyushPandey510/otto) | 14 | 3 | Dec 2026 | 25 Dec 2026 | `TypeScript` | 798 KB |
 | [build_my_own_series](https://github.com/AyushPandey510/build_my_own_series) | 1 | 1 | Nov 2026 | 12 Nov 2026 | `Makefile` | 141 KB |
-| [Portfolio](https://github.com/AyushPandey510/Portfolio) | 8 | 4 | Jan 2026 | 02 Nov 2026 | `TypeScript` | 449 KB |
 | [changeshare](https://github.com/AyushPandey510/changeshare) | 25 | 1 | Oct 2026 | 18 Oct 2026 | `TypeScript` | 76 KB |
 | [skill-navigator-hub](https://github.com/AyushPandey510/skill-navigator-hub) | 23 | 3 | Jan 2025 | 01 Oct 2026 | `TypeScript` | 280 KB |
 | [Space](https://github.com/AyushPandey510/anonymous) | 27 | 10 | Jul 2026 | 29 Sep 2026 | `Dart` | 462 KB |
@@ -244,9 +244,9 @@ pie showData title Where my commits went, last 12 months
 <!-- AUTO:ALL:START -->
 | # | Project | Stack | Last commit | Status |
 |:-:|:--|:--|:--|:-:|
-| 01 | [**otto**](https://github.com/AyushPandey510/otto) · [live ↗](https://otto-liard-psi.vercel.app)<br><sub>No description yet.</sub> | `TypeScript` | [Add Vercel Web Analytics](https://github.com/AyushPandey510/otto/commit/b136bcfafaac9cc23b7fe8b99fe69238ba2d1c82)<br><sub>21h ago</sub> | active |
-| 02 | [**build_my_own_series**](https://github.com/AyushPandey510/build_my_own_series)<br><sub>No description yet.</sub> | `Makefile` | [made chat service in rust](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15)<br><sub>1mo ago</sub> | stable |
-| 03 | [**Portfolio**](https://github.com/AyushPandey510/Portfolio) · [live ↗](https://portfolio-ayushpandey.vercel.app)<br><sub>Personal site. React, Vite, TypeScript, shadcn/ui, Tailwind.</sub> | `TypeScript` | [Add Counter Drop live link](https://github.com/AyushPandey510/Portfolio/commit/430d2b1e6a0276fd73314e9ab3909761fe8ece55)<br><sub>1mo ago</sub> | stable |
+| 01 | [**Portfolio**](https://github.com/AyushPandey510/Portfolio) · [live ↗](https://portfolio-ayushpandey.vercel.app)<br><sub>Personal site. React, Vite, TypeScript, shadcn/ui, Tailwind.</sub> | `TypeScript` | [Merge pull request #1 from AyushPandey510/ver…](https://github.com/AyushPandey510/Portfolio/commit/d85f3312a65d15ec8db78ba4a7f5187438dd2bb3)<br><sub>6h ago</sub> | active |
+| 02 | [**otto**](https://github.com/AyushPandey510/otto) · [live ↗](https://otto-liard-psi.vercel.app)<br><sub>No description yet.</sub> | `TypeScript` | [Add Vercel Web Analytics](https://github.com/AyushPandey510/otto/commit/b136bcfafaac9cc23b7fe8b99fe69238ba2d1c82)<br><sub>1d ago</sub> | active |
+| 03 | [**build_my_own_series**](https://github.com/AyushPandey510/build_my_own_series)<br><sub>No description yet.</sub> | `Makefile` | [made chat service in rust](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15)<br><sub>1mo ago</sub> | stable |
 | 04 | [**changeshare**](https://github.com/AyushPandey510/changeshare)<br><sub>No description yet.</sub> | `TypeScript` | [Switch CLI release to Node.js package](https://github.com/AyushPandey510/changeshare/commit/c8b163bf5f8eea0bbc7d7278a45bbbb761c37c97)<br><sub>2mo ago</sub> | stable |
 | 05 | [**skill-navigator-hub**](https://github.com/AyushPandey510/skill-navigator-hub) · [live ↗](https://skill-navigator-hub.vercel.app)<br><sub>No description yet.</sub> | `TypeScript` | [feat: analytics](https://github.com/AyushPandey510/skill-navigator-hub/commit/48b6293a914ef4e58fa09d057992a856c5839f31)<br><sub>2mo ago</sub> | stable |
 | 06 | [**Space**](https://github.com/AyushPandey510/anonymous)<br><sub>Anonymous, location-gated chat rooms. Rust/Axum geofence engine + Flu…</sub> | `Dart` | [fix: config, envs and docker-ignore](https://github.com/AyushPandey510/anonymous/commit/0207cd3ce3c28e23619d12f4a9d9dd482fef2042)<br><sub>2mo ago</sub> | stable |
@@ -279,6 +279,6 @@ pie showData title Where my commits went, last 12 months
 
 <p align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Updated automatically · 26 Dec 2026, 13:26 UTC</sub>
+<sub>Updated automatically · 26 Dec 2026, 22:03 UTC</sub>
 <!-- AUTO:UPDATED:END -->
 </p>
