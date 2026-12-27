@@ -166,7 +166,7 @@ flowchart TB
 <!-- AUTO:COMMITS:START -->
 | When | Repo | Commit |
 |:--|:--|:--|
-| <sub>6h ago</sub> | **Portfolio** | [`d85f331`](https://github.com/AyushPandey510/Portfolio/commit/d85f3312a65d15ec8db78ba4a7f5187438dd2bb3) Merge pull request #1 from AyushPandey510/vercel/install-vercel-web-a… |
+| <sub>14h ago</sub> | **Portfolio** | [`d85f331`](https://github.com/AyushPandey510/Portfolio/commit/d85f3312a65d15ec8db78ba4a7f5187438dd2bb3) Merge pull request #1 from AyushPandey510/vercel/install-vercel-web-a… |
 | <sub>1d ago</sub> | **otto** | [`b136bcf`](https://github.com/AyushPandey510/otto/commit/b136bcfafaac9cc23b7fe8b99fe69238ba2d1c82) Add Vercel Web Analytics |
 | <sub>1d ago</sub> | **otto** | [`6e6433e`](https://github.com/AyushPandey510/otto/commit/6e6433eed139694918ede004d80b3e42d1d9fa00) feat: chrome extension |
 | <sub>1d ago</sub> | **otto** | [`864522a`](https://github.com/AyushPandey510/otto/commit/864522a7eb7c8772bccd8276bcf0f9fdef6520fa) Vercel hosting and PWA |
@@ -244,7 +244,7 @@ pie showData title Where my commits went, last 12 months
 <!-- AUTO:ALL:START -->
 | # | Project | Stack | Last commit | Status |
 |:-:|:--|:--|:--|:-:|
-| 01 | [**Portfolio**](https://github.com/AyushPandey510/Portfolio) · [live ↗](https://portfolio-ayushpandey.vercel.app)<br><sub>Personal site. React, Vite, TypeScript, shadcn/ui, Tailwind.</sub> | `TypeScript` | [Merge pull request #1 from AyushPandey510/ver…](https://github.com/AyushPandey510/Portfolio/commit/d85f3312a65d15ec8db78ba4a7f5187438dd2bb3)<br><sub>6h ago</sub> | active |
+| 01 | [**Portfolio**](https://github.com/AyushPandey510/Portfolio) · [live ↗](https://portfolio-ayushpandey.vercel.app)<br><sub>Personal site. React, Vite, TypeScript, shadcn/ui, Tailwind.</sub> | `TypeScript` | [Merge pull request #1 from AyushPandey510/ver…](https://github.com/AyushPandey510/Portfolio/commit/d85f3312a65d15ec8db78ba4a7f5187438dd2bb3)<br><sub>14h ago</sub> | active |
 | 02 | [**otto**](https://github.com/AyushPandey510/otto) · [live ↗](https://otto-liard-psi.vercel.app)<br><sub>No description yet.</sub> | `TypeScript` | [Add Vercel Web Analytics](https://github.com/AyushPandey510/otto/commit/b136bcfafaac9cc23b7fe8b99fe69238ba2d1c82)<br><sub>1d ago</sub> | active |
 | 03 | [**build_my_own_series**](https://github.com/AyushPandey510/build_my_own_series)<br><sub>No description yet.</sub> | `Makefile` | [made chat service in rust](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15)<br><sub>1mo ago</sub> | stable |
 | 04 | [**changeshare**](https://github.com/AyushPandey510/changeshare)<br><sub>No description yet.</sub> | `TypeScript` | [Switch CLI release to Node.js package](https://github.com/AyushPandey510/changeshare/commit/c8b163bf5f8eea0bbc7d7278a45bbbb761c37c97)<br><sub>2mo ago</sub> | stable |
@@ -279,6 +279,6 @@ pie showData title Where my commits went, last 12 months
 
 <p align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Updated automatically · 26 Dec 2026, 22:03 UTC</sub>
+<sub>Updated automatically · 27 Dec 2026, 05:59 UTC</sub>
 <!-- AUTO:UPDATED:END -->
 </p>
