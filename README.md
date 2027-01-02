@@ -166,7 +166,8 @@ flowchart TB
 <!-- AUTO:COMMITS:START -->
 | When | Repo | Commit |
 |:--|:--|:--|
-| <sub>6d ago</sub> | **Portfolio** | [`d85f331`](https://github.com/AyushPandey510/Portfolio/commit/d85f3312a65d15ec8db78ba4a7f5187438dd2bb3) Merge pull request #1 from AyushPandey510/vercel/install-vercel-web-a… |
+| <sub>11h ago</sub> | **Placement_study_Material** | [`727a63d`](https://github.com/AyushPandey510/Placement_study_Material/commit/727a63d7940bb1653c22b342901df17d23b127a6) Merge pull request #1 from AyushPandey510/vercel/vercel-web-analytics… |
+| <sub>1w ago</sub> | **Portfolio** | [`d85f331`](https://github.com/AyushPandey510/Portfolio/commit/d85f3312a65d15ec8db78ba4a7f5187438dd2bb3) Merge pull request #1 from AyushPandey510/vercel/install-vercel-web-a… |
 | <sub>1mo ago</sub> | **build_my_own_series** | [`e7d0efb`](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15) made chat service in rust |
 | <sub>2mo ago</sub> | **Portfolio** | [`430d2b1`](https://github.com/AyushPandey510/Portfolio/commit/430d2b1e6a0276fd73314e9ab3909761fe8ece55) Add Counter Drop live link |
 | <sub>2mo ago</sub> | **Portfolio** | [`39d22fd`](https://github.com/AyushPandey510/Portfolio/commit/39d22fd5b23b6064e1f937ec34ebf460f362ffea) Add Google Search Console verification |
@@ -175,7 +176,6 @@ flowchart TB
 | <sub>2mo ago</sub> | **changeshare** | [`25175eb`](https://github.com/AyushPandey510/changeshare/commit/25175ebb5863de6ad6fb40cb6fe37ce7d7678ba8) Compress CLI release downloads |
 | <sub>3mo ago</sub> | **skill-navigator-hub** | [`48b6293`](https://github.com/AyushPandey510/skill-navigator-hub/commit/48b6293a914ef4e58fa09d057992a856c5839f31) feat: analytics |
 | <sub>3mo ago</sub> | **skill-navigator-hub** | [`6181059`](https://github.com/AyushPandey510/skill-navigator-hub/commit/6181059fd9fd78ab9244c75127d7b946665947ff) feat: pwa , export and pomodoro |
-| <sub>3mo ago</sub> | **skill-navigator-hub** | [`4309bae`](https://github.com/AyushPandey510/skill-navigator-hub/commit/4309bae8a30ddada2a83dbd0db8132e84787fced) feat: full ui change |
 <!-- AUTO:COMMITS:END -->
 
 ## Metrics
@@ -188,8 +188,8 @@ flowchart TB
 %%{init: {"theme":"base","themeVariables":{"pie1":"#6E8CA8","pie2":"#6F9A82","pie3":"#A8906A","pie4":"#8A7FA8","pie5":"#A86B6B","pie6":"#7A92A8","pie7":"#8C956A","pie8":"#6E7681","pieStrokeColor":"#0D1117","pieStrokeWidth":"2px","pieOuterStrokeColor":"#30363D","pieTitleTextColor":"#E6EDF3","pieSectionTextColor":"#0D1117","pieLegendTextColor":"#E6EDF3","fontFamily":"monospace"}}}%%
 pie showData title Where my commits went, last 12 months
     "SwiftShare" : 44
+    "Placement_study_Material" : 19
     "Space" : 19
-    "Placement_study_Material" : 18
     "changeshare" : 16
     "LifeEngine AI" : 13
     "skill-navigator-hub" : 10
@@ -209,6 +209,7 @@ pie showData title Where my commits went, last 12 months
 <!-- AUTO:COMPARE:START -->
 | Project | Commits | Active days (12m) | First commit | Latest commit | Main language | Size |
 |:--|--:|--:|:--|:--|:--|--:|
+| [Placement_study_Material](https://github.com/AyushPandey510/Placement_study_Material) | 20 | 2 | Apr 2026 | 02 Jan 2027 | `Python` | 256.4 MB |
 | [Portfolio](https://github.com/AyushPandey510/Portfolio) | 10 | 5 | Jan 2026 | 26 Dec 2026 | `TypeScript` | 449 KB |
 | [build_my_own_series](https://github.com/AyushPandey510/build_my_own_series) | 1 | 1 | Nov 2026 | 12 Nov 2026 | `Makefile` | 141 KB |
 | [changeshare](https://github.com/AyushPandey510/changeshare) | 25 | 1 | Oct 2026 | 18 Oct 2026 | `TypeScript` | 76 KB |
@@ -222,7 +223,6 @@ pie showData title Where my commits went, last 12 months
 | [indiamart-data-engineering-pipeline](https://github.com/AyushPandey510/indiamart-data-engineering-pipeline) | 2 | 2 | Apr 2026 | 19 May 2026 | `Python` | 64 KB |
 | [LifeEngine AI](https://github.com/AyushPandey510/LifeEngine) | 13 | 3 | Apr 2026 | 05 May 2026 | `Python` | 155 KB |
 | [PDF-QA RAG](https://github.com/AyushPandey510/PDF-QA-RAG-OLLAMA-llama3) | 2 | 2 | Apr 2026 | 02 May 2026 | `Python` | 6 KB |
-| [Placement_study_Material](https://github.com/AyushPandey510/Placement_study_Material) | 18 | 1 | Apr 2026 | 01 May 2026 | `Python` | 256.4 MB |
 | [School](https://github.com/AyushPandey510/School) | 9 | 3 | Mar 2026 | 06 Apr 2026 | `JavaScript` | 83 KB |
 | [Stock_Market](https://github.com/AyushPandey510/Stock_Market) | 1 | 1 | Apr 2026 | 01 Apr 2026 | `Python` | 33 KB |
 | [Madhav-gpt](https://github.com/AyushPandey510/Madhav-gpt) | 5 | 1 | Mar 2026 | 24 Mar 2026 | `JavaScript` | 50 KB |
@@ -243,25 +243,25 @@ pie showData title Where my commits went, last 12 months
 <!-- AUTO:ALL:START -->
 | # | Project | Stack | Last commit | Status |
 |:-:|:--|:--|:--|:-:|
-| 01 | [**Portfolio**](https://github.com/AyushPandey510/Portfolio) · [live ↗](https://portfolio-ayushpandey.vercel.app)<br><sub>Personal site. React, Vite, TypeScript, shadcn/ui, Tailwind.</sub> | `TypeScript` | [Merge pull request #1 from AyushPandey510/ver…](https://github.com/AyushPandey510/Portfolio/commit/d85f3312a65d15ec8db78ba4a7f5187438dd2bb3)<br><sub>6d ago</sub> | active |
-| 02 | [**build_my_own_series**](https://github.com/AyushPandey510/build_my_own_series)<br><sub>No description yet.</sub> | `Makefile` | [made chat service in rust](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15)<br><sub>1mo ago</sub> | stable |
-| 03 | [**changeshare**](https://github.com/AyushPandey510/changeshare)<br><sub>No description yet.</sub> | `TypeScript` | [Switch CLI release to Node.js package](https://github.com/AyushPandey510/changeshare/commit/c8b163bf5f8eea0bbc7d7278a45bbbb761c37c97)<br><sub>2mo ago</sub> | stable |
-| 04 | [**skill-navigator-hub**](https://github.com/AyushPandey510/skill-navigator-hub) · [live ↗](https://skill-navigator-hub.vercel.app)<br><sub>No description yet.</sub> | `TypeScript` | [feat: analytics](https://github.com/AyushPandey510/skill-navigator-hub/commit/48b6293a914ef4e58fa09d057992a856c5839f31)<br><sub>3mo ago</sub> | stable |
-| 05 | [**Space**](https://github.com/AyushPandey510/anonymous)<br><sub>Anonymous, location-gated chat rooms. Rust/Axum geofence engine + Flu…</sub> | `Dart` | [fix: config, envs and docker-ignore](https://github.com/AyushPandey510/anonymous/commit/0207cd3ce3c28e23619d12f4a9d9dd482fef2042)<br><sub>3mo ago</sub> | stable |
-| 06 | [**SwiftShare**](https://github.com/AyushPandey510/SwiftShare) · [live ↗](https://swift-share-tau.vercel.app)<br><sub>Send a file, share a 6-char code. Rust/warp API, React web, Flutter +…</sub> | `Dart` | [feat: added a structured design file in web a…](https://github.com/AyushPandey510/SwiftShare/commit/cdba414333e263f970623cd4cdeba2a58f9211c3)<br><sub>3mo ago</sub> | stable |
-| 07 | [**FieldTrace**](https://github.com/AyushPandey510/FieldTrace)<br><sub>No description yet.</sub> | `Dart` | [Quick Prototye Ready](https://github.com/AyushPandey510/FieldTrace/commit/ac9307ddcb5a7ebf881b348dcd3d3e91f26d7eb3)<br><sub>3mo ago</sub> | stable |
-| 08 | [**XpenseCalc**](https://github.com/AyushPandey510/expense_calc)<br><sub>Reads bank SMS, parses UPI/debit/credit and charts your spending. Flu…</sub> | `Dart` | [update: updated the readme](https://github.com/AyushPandey510/expense_calc/commit/71977b8c428a4dff69cc7899b784c2970bbadb55)<br><sub>4mo ago</sub> | dormant |
-| 09 | [**Procastinator**](https://github.com/AyushPandey510/Procastinator)<br><sub>No description yet.</sub> | `Makefile` | [fix:resolved bugs](https://github.com/AyushPandey510/Procastinator/commit/0421924b70d957f609741e70d8b2a3a3cd81157e)<br><sub>5mo ago</sub> | dormant |
-| 10 | [**School-Management-System**](https://github.com/AyushPandey510/School-Management-System)<br><sub>No description yet.</sub> | `Dart` | [Initial Commit](https://github.com/AyushPandey510/School-Management-System/commit/92d82f99df1ae1ad35e0efe22c4d786efece91a3)<br><sub>7mo ago</sub> | dormant |
-| 11 | [**indiamart-data-engineering-pipeline**](https://github.com/AyushPandey510/indiamart-data-engineering-pipeline)<br><sub>No description yet.</sub> | `Python` | [Fix readme](https://github.com/AyushPandey510/indiamart-data-engineering-pipeline/commit/17d6c0d3d5eed62689e83c5bb74184e3f49142a1)<br><sub>7mo ago</sub> | dormant |
-| 12 | [**LifeEngine AI**](https://github.com/AyushPandey510/LifeEngine) · [live ↗](https://life-engine-orcin.vercel.app)<br><sub>Chat with your future self. FastAPI, Postgres, Redis, Celery, FAISS m…</sub> | `Python` | [fix alembic multiple heads and shorten revisi…](https://github.com/AyushPandey510/LifeEngine/commit/e168fbe061ea47eaf8d6e24c66f0362c9558040d)<br><sub>8mo ago</sub> | dormant |
+| 01 | [**Placement_study_Material**](https://github.com/AyushPandey510/Placement_study_Material) · [live ↗](https://placement-study-material.vercel.app)<br><sub>No description yet.</sub> | `Python` | [Merge pull request #1 from AyushPandey510/ver…](https://github.com/AyushPandey510/Placement_study_Material/commit/727a63d7940bb1653c22b342901df17d23b127a6)<br><sub>11h ago</sub> | active |
+| 02 | [**Portfolio**](https://github.com/AyushPandey510/Portfolio) · [live ↗](https://portfolio-ayushpandey.vercel.app)<br><sub>Personal site. React, Vite, TypeScript, shadcn/ui, Tailwind.</sub> | `TypeScript` | [Merge pull request #1 from AyushPandey510/ver…](https://github.com/AyushPandey510/Portfolio/commit/d85f3312a65d15ec8db78ba4a7f5187438dd2bb3)<br><sub>1w ago</sub> | active |
+| 03 | [**build_my_own_series**](https://github.com/AyushPandey510/build_my_own_series)<br><sub>No description yet.</sub> | `Makefile` | [made chat service in rust](https://github.com/AyushPandey510/build_my_own_series/commit/e7d0efb5a181277e41cf8757e8acc9b2dd9e8c15)<br><sub>1mo ago</sub> | stable |
+| 04 | [**changeshare**](https://github.com/AyushPandey510/changeshare)<br><sub>No description yet.</sub> | `TypeScript` | [Switch CLI release to Node.js package](https://github.com/AyushPandey510/changeshare/commit/c8b163bf5f8eea0bbc7d7278a45bbbb761c37c97)<br><sub>2mo ago</sub> | stable |
+| 05 | [**skill-navigator-hub**](https://github.com/AyushPandey510/skill-navigator-hub) · [live ↗](https://skill-navigator-hub.vercel.app)<br><sub>No description yet.</sub> | `TypeScript` | [feat: analytics](https://github.com/AyushPandey510/skill-navigator-hub/commit/48b6293a914ef4e58fa09d057992a856c5839f31)<br><sub>3mo ago</sub> | stable |
+| 06 | [**Space**](https://github.com/AyushPandey510/anonymous)<br><sub>Anonymous, location-gated chat rooms. Rust/Axum geofence engine + Flu…</sub> | `Dart` | [fix: config, envs and docker-ignore](https://github.com/AyushPandey510/anonymous/commit/0207cd3ce3c28e23619d12f4a9d9dd482fef2042)<br><sub>3mo ago</sub> | stable |
+| 07 | [**SwiftShare**](https://github.com/AyushPandey510/SwiftShare) · [live ↗](https://swift-share-tau.vercel.app)<br><sub>Send a file, share a 6-char code. Rust/warp API, React web, Flutter +…</sub> | `Dart` | [feat: added a structured design file in web a…](https://github.com/AyushPandey510/SwiftShare/commit/cdba414333e263f970623cd4cdeba2a58f9211c3)<br><sub>3mo ago</sub> | stable |
+| 08 | [**FieldTrace**](https://github.com/AyushPandey510/FieldTrace)<br><sub>No description yet.</sub> | `Dart` | [Quick Prototye Ready](https://github.com/AyushPandey510/FieldTrace/commit/ac9307ddcb5a7ebf881b348dcd3d3e91f26d7eb3)<br><sub>3mo ago</sub> | stable |
+| 09 | [**XpenseCalc**](https://github.com/AyushPandey510/expense_calc)<br><sub>Reads bank SMS, parses UPI/debit/credit and charts your spending. Flu…</sub> | `Dart` | [update: updated the readme](https://github.com/AyushPandey510/expense_calc/commit/71977b8c428a4dff69cc7899b784c2970bbadb55)<br><sub>4mo ago</sub> | dormant |
+| 10 | [**Procastinator**](https://github.com/AyushPandey510/Procastinator)<br><sub>No description yet.</sub> | `Makefile` | [fix:resolved bugs](https://github.com/AyushPandey510/Procastinator/commit/0421924b70d957f609741e70d8b2a3a3cd81157e)<br><sub>5mo ago</sub> | dormant |
+| 11 | [**School-Management-System**](https://github.com/AyushPandey510/School-Management-System)<br><sub>No description yet.</sub> | `Dart` | [Initial Commit](https://github.com/AyushPandey510/School-Management-System/commit/92d82f99df1ae1ad35e0efe22c4d786efece91a3)<br><sub>7mo ago</sub> | dormant |
+| 12 | [**indiamart-data-engineering-pipeline**](https://github.com/AyushPandey510/indiamart-data-engineering-pipeline)<br><sub>No description yet.</sub> | `Python` | [Fix readme](https://github.com/AyushPandey510/indiamart-data-engineering-pipeline/commit/17d6c0d3d5eed62689e83c5bb74184e3f49142a1)<br><sub>7mo ago</sub> | dormant |
 
 <details><summary><b>+ 9 more repos</b></summary>
 
 | # | Project | Stack | Last commit | Status |
 |:-:|:--|:--|:--|:-:|
-| 13 | [**PDF-QA RAG**](https://github.com/AyushPandey510/PDF-QA-RAG-OLLAMA-llama3)<br><sub>Ask a PDF anything, answered only from its text. MiniLM embeddings, F…</sub> | `Python` | [Update README.md](https://github.com/AyushPandey510/PDF-QA-RAG-OLLAMA-llama3/commit/d5f4e7b3fc9d632d290937b62525a2d5a9684145)<br><sub>8mo ago</sub> | dormant |
-| 14 | [**Placement_study_Material**](https://github.com/AyushPandey510/Placement_study_Material) · [live ↗](https://placement-study-material.vercel.app)<br><sub>No description yet.</sub> | `Python` | [fix: update Groq model name and fix indentati…](https://github.com/AyushPandey510/Placement_study_Material/commit/9b52d923f1723ccd0187e935c27824c452bd56e0)<br><sub>8mo ago</sub> | dormant |
+| 13 | [**LifeEngine AI**](https://github.com/AyushPandey510/LifeEngine) · [live ↗](https://life-engine-orcin.vercel.app)<br><sub>Chat with your future self. FastAPI, Postgres, Redis, Celery, FAISS m…</sub> | `Python` | [fix alembic multiple heads and shorten revisi…](https://github.com/AyushPandey510/LifeEngine/commit/e168fbe061ea47eaf8d6e24c66f0362c9558040d)<br><sub>8mo ago</sub> | dormant |
+| 14 | [**PDF-QA RAG**](https://github.com/AyushPandey510/PDF-QA-RAG-OLLAMA-llama3)<br><sub>Ask a PDF anything, answered only from its text. MiniLM embeddings, F…</sub> | `Python` | [Update README.md](https://github.com/AyushPandey510/PDF-QA-RAG-OLLAMA-llama3/commit/d5f4e7b3fc9d632d290937b62525a2d5a9684145)<br><sub>8mo ago</sub> | dormant |
 | 15 | [**School**](https://github.com/AyushPandey510/School) · [live ↗](https://school-two-sand.vercel.app)<br><sub>Edumentors Kids International School</sub> | `JavaScript` | [resolved the issue of learn more button in ad…](https://github.com/AyushPandey510/School/commit/0b84a1039bbf2d8a24c94997f969eb3077ee06ef)<br><sub>9mo ago</sub> | dormant |
 | 16 | [**Stock_Market**](https://github.com/AyushPandey510/Stock_Market)<br><sub>No description yet.</sub> | `Python` | [Initial commit](https://github.com/AyushPandey510/Stock_Market/commit/0a7983a0e12d6cb19eece95fe298a04ccccecc45)<br><sub>9mo ago</sub> | dormant |
 | 17 | [**Madhav-gpt**](https://github.com/AyushPandey510/Madhav-gpt)<br><sub>No description yet.</sub> | `JavaScript` | [Fixed the issues listed in BUGFIXES.md](https://github.com/AyushPandey510/Madhav-gpt/commit/fd7404c888822d8720abf808022173317488c6ef)<br><sub>9mo ago</sub> | dormant |
@@ -277,6 +277,6 @@ pie showData title Where my commits went, last 12 months
 
 <p align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Updated automatically · 02 Jan 2027, 06:45 UTC</sub>
+<sub>Updated automatically · 02 Jan 2027, 18:34 UTC</sub>
 <!-- AUTO:UPDATED:END -->
 </p>
